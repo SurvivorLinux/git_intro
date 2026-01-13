@@ -1,1 +1,1 @@
-Isaiah Shrivershriveri@oregonstate.edu
+Isaiah Shrivershriveri@oregonstate.edublue
