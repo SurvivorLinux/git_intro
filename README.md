@@ -1,1 +1,1 @@
-Isaiah Shriver
+Isaiah Shrivershriveri@oregonstate.edu
